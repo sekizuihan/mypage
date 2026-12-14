@@ -3,66 +3,31 @@
   "bio": "2003年生まれ。日常的なイメージの収集や複製技術に関心を持ち、写真やVJを起点とした領域横断的なビジュアル表現を展開している。\n\nTouchDesignerを主軸とした視覚演出やシステム構築を得意とし、プログラミング技術と視覚芸術を融合させたアプローチを実践している。VJ・映像演出では、フォトグラメトリや写真を用いた生活の手触りとパフォーマンス空間を緩やかに繋げるような有機的な表現を得意とし、既存の形式に捉われない表現を日々模索している。\n\n「米田」名義でVJとして、「sekizuihan」名義でDJとして活動。「Maltine Records 20th EVENT『CITY』」や「アンビエント茨木」、「E.T. Vol.11 (Electric Treatment)」などでのライブビジュアル演出を担当。近年は京都国際写真祭の関連イベント「KG+」での個展「切断面」の開催をはじめ、グループ展への参加から、オーディオビジュアルイベント「Flow」の立ち上げ、さらに企業のPR映像の企画・映像制作まで、多角的に活動の場を広げている。",
   "sections": [
     {
-      "title": "Exhibition",
-      "items": [
-        {
-          "date": "2026/8",
-          "text": "グループ展「とけきらないようにまぜてみる」@Project Space hazi",
-          "link": "https://www.instagram.com/p/Dbo4FPAEzWv/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-          "linkLabel": "link"
-        },
-        {
-          "date": "2026/3",
-          "text": "立命館大学映像展@立命館大学",
-          "link": "",
-          "linkLabel": ""
-        },
-        {
-          "date": "2025/4",
-          "text": "京都国際写真祭サテライトKG+ 個展「切断面」@gallery Metabo",
-          "link": "",
-          "linkLabel": ""
-        },
-        {
-          "date": "2024/11",
-          "text": "3人展「Re：構築」@kumagusuku",
-          "link": "",
-          "linkLabel": ""
-        },
-        {
-          "date": "2024/10",
-          "text": "ジャンキャリ2024@立命館大学",
-          "link": "",
-          "linkLabel": ""
-        },
-        {
-          "date": "2024/8",
-          "text": "グループ展「らしさ」@京都写真美術館",
-          "link": "",
-          "linkLabel": ""
-        },
-        {
-          "date": "2023/10",
-          "text": "ジャンキャリ2023@立命館大学",
-          "link": "",
-          "linkLabel": ""
-        },
-        {
-          "date": "2023/9",
-          "text": "グループ展「Mirror,mirrors」　@堀川御池ギャラリー",
-          "link": "",
-          "linkLabel": ""
-        }
-      ]
-    },
-    {
       "title": "VJ / Movie works",
       "items": [
         {
+          "date": "2026/12",
+          "text": "in the blue shirt meets LAUSBUB @club metro",
+          "link": "https://www.instagram.com/p/Dg4vttZHUFm/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+          "linkLabel": "Archive"
+        },
+        {
+          "date": "2026/12",
+          "text": "NxPC Live vol.80「まるめる ひっぱる」",
+          "link": "https://www.youtube.com/live/1EpUkL_2NDw?si=cfD4I_4DwnP0QAap",
+          "linkLabel": "Archive"
+        },
+        {
+          "date": "2026/10-11",
+          "text": "長谷川白紙「素直な気持ちツアー」 Live Visual",
+          "link": "https://x.com/sekizuihan/status/2123230644524536262?a=5iqP1fQn7-jFwgLSyus&s=20",
+          "linkLabel": "Info"
+        },
+        {
           "date": "2026/10",
           "text": "wav.yo -5th dish-@京都CLUB METRO",
-          "link": "https://www.instagram.com/p/DbDXC-AANsS/?utm_source=ig_web_copy_link&xtok=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-          "linkLabel": "Info"
+          "link": "https://www.instagram.com/p/DeHa3lqHU4E/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+          "linkLabel": "Archive"
         },
         {
           "date": "2026/9",
@@ -177,6 +142,59 @@
           "text": "Prototype@awa bar　VJ",
           "link": "https://x.com/nexus_106/status/1879136391172403487",
           "linkLabel": "Info"
+        }
+      ]
+    },
+    {
+      "title": "Exhibition",
+      "items": [
+        {
+          "date": "2026/8",
+          "text": "グループ展「とけきらないようにまぜてみる」@Project Space hazi",
+          "link": "https://www.instagram.com/p/Dbo4FPAEzWv/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+          "linkLabel": "link"
+        },
+        {
+          "date": "2026/3",
+          "text": "立命館大学映像展@立命館大学",
+          "link": "",
+          "linkLabel": ""
+        },
+        {
+          "date": "2025/4",
+          "text": "京都国際写真祭サテライトKG+ 個展「切断面」@gallery Metabo",
+          "link": "",
+          "linkLabel": ""
+        },
+        {
+          "date": "2024/11",
+          "text": "3人展「Re：構築」@kumagusuku",
+          "link": "",
+          "linkLabel": ""
+        },
+        {
+          "date": "2024/10",
+          "text": "ジャンキャリ2024@立命館大学",
+          "link": "",
+          "linkLabel": ""
+        },
+        {
+          "date": "2024/8",
+          "text": "グループ展「らしさ」@京都写真美術館",
+          "link": "",
+          "linkLabel": ""
+        },
+        {
+          "date": "2023/10",
+          "text": "ジャンキャリ2023@立命館大学",
+          "link": "",
+          "linkLabel": ""
+        },
+        {
+          "date": "2023/9",
+          "text": "グループ展「Mirror,mirrors」　@堀川御池ギャラリー",
+          "link": "",
+          "linkLabel": ""
         }
       ]
     },
